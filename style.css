@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    background: radial-gradient(circle at center, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #00ffea;
+}
+
+.container {
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    background: #00ffea;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #00ccbb;
+}
+
+#output {
+    margin-top: 20px;
+    font-size: 1.2em;
+}
